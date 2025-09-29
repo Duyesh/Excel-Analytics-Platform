@@ -1,0 +1,110 @@
+@import './pages/register.css';
+@import './pages/login.css';
+@import './pages/dashboard.css';
+
+
+/*============ Then Tailwind directives =========*/
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  margin: 0;
+  font-family: sans-serif;
+  background: #f5f5f5;
+}
+.footer{
+  padding: 1rem 2rem;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+}
+
+/* ===== DARK MODE STYLING ===== */
+
+body.dark-mode {
+  background-color: #080d1a;
+  color: #facc15; /* bright yellow text */
+}
+
+/* Generic input styling */
+body.dark-mode input,
+body.dark-mode textarea,
+body.dark-mode select {
+  background-color: #080d1a;
+  color: #facc15;
+  border: 1px solid #4b5563;
+}
+
+/* Card containers like login/register/dashboard */
+body.dark-mode .login-card,
+body.dark-mode .register-card,
+body.dark-mode .dashboard-section{
+  background-color: #0a1121;
+  color: #facc15;
+}
+
+body.dark-mode .register-title,
+body.dark-mode .login-title,
+body.dark-mode .dashboard-title{
+  color:#facc15;
+}
+
+body.dark-mode .register-container,
+body.dark-mode .login-form,
+body.dark-mode .dashboard-container,
+body.dark-mode .upload-dropzone{
+  background-color: #080d1a;
+  color:#facc15;
+}
+
+/* Labels and other text */
+body.dark-mode label,
+body.dark-mode .dashboard-text{
+  color: #facc15;
+}
+
+/* Navbar */
+body.dark-mode nav {
+  background-color: #0a1121;
+  color: #facc15;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.4);
+}
+
+/* Navbar links */
+body.dark-mode nav a {
+  color: #facc15;
+}
+
+body.dark-mode nav a:hover {
+  text-decoration: underline;
+}
+
+/* Footer */
+body.dark-mode footer {
+  background-color: #080d1a;
+  color: #facc15;
+  border-top: 1px solid #374151;
+}
+
+/* Buttons */
+body.dark-mode button {
+  color: #facc15;
+  border: none;
+}
+
+/* Toggle Icon button */
+.dark-toggle {
+  color: inherit;
+  font-size: 1.5rem;
+  background: none;
+  border: none;
+  cursor: pointer;
+  transition: transform 0.2s;
+}
+
+.dark-toggle:hover {
+  transform: scale(1.1);
+}
