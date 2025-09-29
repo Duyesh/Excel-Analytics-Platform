@@ -78,7 +78,7 @@ Install dependencies:
 npm install
 npm run dev
 
-The frontend app should now be accessible in your browser (usually at http://localhost:5173).
+The frontend app should now be accessible in your browser.
 
 🗺 Usage Flow
 Register/Login: New users must first register an account and then log in using the secure forms.
